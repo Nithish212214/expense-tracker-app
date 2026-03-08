@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "My App",
-    "slug": "my-app",
+    "name": "SpendTrack",
+    "slug": "spendtrack",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
+    "scheme": "spendtrack",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
